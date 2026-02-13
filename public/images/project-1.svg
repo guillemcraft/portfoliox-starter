@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <linearGradient id="accent1a" x1="0%" y1="0%" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="accent1b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <!-- Cloud-inspired geometric shapes -->
+  <circle cx="520" cy="140" r="80" fill="url(#accent1a)" stroke="#6366f1" stroke-width="1" stroke-opacity="0.3"/>
+  <circle cx="600" cy="180" r="60" fill="url(#accent1b)" stroke="#818cf8" stroke-width="1" stroke-opacity="0.2"/>
+  <circle cx="480" cy="190" r="50" fill="url(#accent1a)" stroke="#6366f1" stroke-width="1" stroke-opacity="0.2"/>
+  <!-- Sync arrows abstraction -->
+  <path d="M560 260 L610 240 L610 250 L640 250 L640 270 L610 270 L610 280 Z" fill="#6366f1" fill-opacity="0.5"/>
+  <path d="M580 310 L530 330 L530 320 L500 320 L500 300 L530 300 L530 290 Z" fill="#818cf8" fill-opacity="0.4"/>
+  <!-- Decorative grid lines -->
+  <line x1="150" y1="80" x2="150" y2="370" stroke="#6366f1" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="250" y1="80" x2="250" y2="370" stroke="#6366f1" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="350" y1="80" x2="350" y2="370" stroke="#6366f1" stroke-opacity="0.08" stroke-width="1"/>
+  <line x1="100" y1="150" x2="700" y2="150" stroke="#6366f1" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="100" y1="225" x2="700" y2="225" stroke="#6366f1" stroke-opacity="0.06" stroke-width="1"/>
+  <line x1="100" y1="300" x2="700" y2="300" stroke="#6366f1" stroke-opacity="0.06" stroke-width="1"/>
+  <!-- Small floating dots -->
+  <circle cx="200" cy="130" r="3" fill="#818cf8" fill-opacity="0.5"/>
+  <circle cx="300" cy="180" r="2" fill="#6366f1" fill-opacity="0.4"/>
+  <circle cx="170" cy="280" r="2.5" fill="#818cf8" fill-opacity="0.3"/>
+  <circle cx="680" cy="120" r="2" fill="#a5b4fc" fill-opacity="0.4"/>
+  <circle cx="420" cy="350" r="3" fill="#6366f1" fill-opacity="0.3"/>
+  <!-- Project name -->
+  <text x="400" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#a1a1aa" text-anchor="middle" letter-spacing="6" text-transform="uppercase">CLOUDSYNC</text>
+</svg>

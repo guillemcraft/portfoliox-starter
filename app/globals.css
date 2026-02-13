@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* ============================================================
+   PortfolioX Starter — "Ink & Indigo" Design Tokens
+   Change --accent to rebrand the entire site.
+   ============================================================ */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --accent: 99 102 241;        /* indigo-500 — change this one value */
+  --background: 255 255 255;
+  --foreground: 24 24 27;      /* zinc-900 */
+  --muted: 113 113 122;        /* zinc-500 */
+  --border: 228 228 231;       /* zinc-200 */
+  --card: 250 250 250;         /* zinc-50 */
+}
+
+.dark {
+  --background: 9 9 11;        /* zinc-950 */
+  --foreground: 244 244 245;   /* zinc-100 */
+  --muted: 161 161 170;        /* zinc-400 */
+  --border: 39 39 42;          /* zinc-800 */
+  --card: 24 24 27;            /* zinc-900 */
+}
+
+@theme inline {
+  --color-accent: rgb(var(--accent));
+  --color-accent-light: rgb(var(--accent) / 0.1);
+  --color-accent-mid: rgb(var(--accent) / 0.2);
+  --color-bg: rgb(var(--background));
+  --color-fg: rgb(var(--foreground));
+  --color-muted: rgb(var(--muted));
+  --color-border: rgb(var(--border));
+  --color-card: rgb(var(--card));
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Base */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection */
+::selection {
+  background: rgb(var(--accent) / 0.2);
+  color: var(--color-fg);
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <!-- Metrics bar chart abstraction -->
+  <rect x="440" y="240" width="36" height="100" rx="4" fill="url(#bar2)"/>
+  <rect x="490" y="190" width="36" height="150" rx="4" fill="url(#bar2)" fill-opacity="0.85"/>
+  <rect x="540" y="160" width="36" height="180" rx="4" fill="url(#bar2)" fill-opacity="0.7"/>
+  <rect x="590" y="210" width="36" height="130" rx="4" fill="url(#bar2)" fill-opacity="0.55"/>
+  <rect x="640" y="130" width="36" height="210" rx="4" fill="url(#bar2)" fill-opacity="0.9"/>
+  <rect x="690" y="170" width="36" height="170" rx="4" fill="url(#bar2)" fill-opacity="0.65"/>
+  <!-- Trend line -->
+  <polyline points="458,230 508,180 558,150 608,200 658,120 708,160" fill="none" stroke="#a5b4fc" stroke-width="2" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="458" cy="230" r="4" fill="#a5b4fc" fill-opacity="0.8"/>
+  <circle cx="508" cy="180" r="4" fill="#a5b4fc" fill-opacity="0.8"/>
+  <circle cx="558" cy="150" r="4" fill="#a5b4fc" fill-opacity="0.8"/>
+  <circle cx="608" cy="200" r="4" fill="#a5b4fc" fill-opacity="0.8"/>
+  <circle cx="658" cy="120" r="4" fill="#a5b4fc" fill-opacity="0.8"/>
+  <circle cx="708" cy="160" r="4" fill="#a5b4fc" fill-opacity="0.8"/>
+  <!-- Baseline -->
+  <line x1="430" y1="340" x2="740" y2="340" stroke="#3f3f46" stroke-width="1"/>
+  <!-- Decorative grid -->
+  <line x1="430" y1="120" x2="430" y2="340" stroke="#3f3f46" stroke-width="1" stroke-opacity="0.5"/>
+  <line x1="430" y1="180" x2="740" y2="180" stroke="#3f3f46" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.2"/>
+  <line x1="430" y1="260" x2="740" y2="260" stroke="#3f3f46" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.2"/>
+  <!-- Left side abstract metric cards -->
+  <rect x="80" y="130" width="200" height="60" rx="8" fill="#27272a" stroke="#3f3f46" stroke-width="1"/>
+  <rect x="92" y="148" width="60" height="8" rx="4" fill="#6366f1" fill-opacity="0.5"/>
+  <rect x="92" y="166" width="100" height="6" rx="3" fill="#3f3f46"/>
+  <rect x="80" y="210" width="200" height="60" rx="8" fill="#27272a" stroke="#3f3f46" stroke-width="1"/>
+  <rect x="92" y="228" width="80" height="8" rx="4" fill="#818cf8" fill-opacity="0.5"/>
+  <rect x="92" y="246" width="120" height="6" rx="3" fill="#3f3f46"/>
+  <rect x="80" y="290" width="200" height="60" rx="8" fill="#27272a" stroke="#3f3f46" stroke-width="1"/>
+  <rect x="92" y="308" width="45" height="8" rx="4" fill="#a5b4fc" fill-opacity="0.5"/>
+  <rect x="92" y="326" width="90" height="6" rx="3" fill="#3f3f46"/>
+  <!-- Floating dots -->
+  <circle cx="350" cy="160" r="2" fill="#6366f1" fill-opacity="0.4"/>
+  <circle cx="380" cy="300" r="3" fill="#818cf8" fill-opacity="0.3"/>
+  <circle cx="120" cy="110" r="2" fill="#a5b4fc" fill-opacity="0.3"/>
+  <!-- Project name -->
+  <text x="400" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#a1a1aa" text-anchor="middle" letter-spacing="6">DEVMETRICS</text>
+</svg>

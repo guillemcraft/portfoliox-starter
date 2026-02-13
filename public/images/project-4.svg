@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg4" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <linearGradient id="accent4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)"/>
+  <!-- Book / dictionary abstraction -->
+  <rect x="490" y="90" width="220" height="280" rx="6" fill="#1c1c20" stroke="#3f3f46" stroke-width="1"/>
+  <rect x="490" y="90" width="10" height="280" rx="2" fill="#6366f1" fill-opacity="0.3"/>
+  <!-- Text lines representing definitions -->
+  <rect x="520" y="120" width="60" height="10" rx="5" fill="#6366f1" fill-opacity="0.5"/>
+  <rect x="520" y="142" width="160" height="5" rx="2.5" fill="#3f3f46"/>
+  <rect x="520" y="155" width="140" height="5" rx="2.5" fill="#3f3f46" fill-opacity="0.6"/>
+  <rect x="520" y="168" width="150" height="5" rx="2.5" fill="#3f3f46" fill-opacity="0.4"/>
+  <rect x="520" y="200" width="50" height="10" rx="5" fill="#818cf8" fill-opacity="0.5"/>
+  <rect x="520" y="222" width="155" height="5" rx="2.5" fill="#3f3f46"/>
+  <rect x="520" y="235" width="130" height="5" rx="2.5" fill="#3f3f46" fill-opacity="0.6"/>
+  <rect x="520" y="248" width="145" height="5" rx="2.5" fill="#3f3f46" fill-opacity="0.4"/>
+  <rect x="520" y="280" width="55" height="10" rx="5" fill="#a5b4fc" fill-opacity="0.4"/>
+  <rect x="520" y="302" width="160" height="5" rx="2.5" fill="#3f3f46"/>
+  <rect x="520" y="315" width="120" height="5" rx="2.5" fill="#3f3f46" fill-opacity="0.6"/>
+  <rect x="520" y="328" width="140" height="5" rx="2.5" fill="#3f3f46" fill-opacity="0.4"/>
+  <!-- Large letter abstraction for "Lexicon" -->
+  <text x="200" y="230" font-family="Georgia, 'Times New Roman', serif" font-size="180" font-weight="700" fill="#6366f1" fill-opacity="0.12">Lx</text>
+  <!-- Connecting nodes / knowledge graph -->
+  <circle cx="160" cy="130" r="6" fill="#6366f1" fill-opacity="0.4"/>
+  <circle cx="280" cy="110" r="4" fill="#818cf8" fill-opacity="0.35"/>
+  <circle cx="340" cy="180" r="5" fill="#a5b4fc" fill-opacity="0.3"/>
+  <circle cx="130" cy="280" r="5" fill="#818cf8" fill-opacity="0.3"/>
+  <circle cx="310" cy="300" r="4" fill="#6366f1" fill-opacity="0.35"/>
+  <circle cx="380" cy="260" r="3" fill="#a5b4fc" fill-opacity="0.25"/>
+  <!-- Connection lines -->
+  <line x1="160" y1="130" x2="280" y2="110" stroke="#6366f1" stroke-opacity="0.15" stroke-width="1"/>
+  <line x1="280" y1="110" x2="340" y2="180" stroke="#818cf8" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="130" y1="280" x2="310" y2="300" stroke="#6366f1" stroke-opacity="0.12" stroke-width="1"/>
+  <line x1="310" y1="300" x2="380" y2="260" stroke="#818cf8" stroke-opacity="0.1" stroke-width="1"/>
+  <line x1="340" y1="180" x2="380" y2="260" stroke="#a5b4fc" stroke-opacity="0.1" stroke-width="1"/>
+  <!-- Floating dots -->
+  <circle cx="440" cy="100" r="2" fill="#6366f1" fill-opacity="0.3"/>
+  <circle cx="420" cy="350" r="2.5" fill="#818cf8" fill-opacity="0.25"/>
+  <!-- Project name -->
+  <text x="400" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#a1a1aa" text-anchor="middle" letter-spacing="6">LEXICON</text>
+</svg>

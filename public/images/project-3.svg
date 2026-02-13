@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#27272a"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <!-- Invoice document abstraction -->
+  <rect x="480" y="70" width="240" height="310" rx="12" fill="#1c1c20" stroke="#3f3f46" stroke-width="1"/>
+  <rect x="480" y="70" width="240" height="50" rx="12" fill="url(#accent3)"/>
+  <rect x="500" y="88" width="70" height="10" rx="5" fill="white" fill-opacity="0.6"/>
+  <!-- Invoice lines -->
+  <rect x="500" y="145" width="120" height="6" rx="3" fill="#3f3f46"/>
+  <rect x="500" y="163" width="180" height="6" rx="3" fill="#3f3f46" fill-opacity="0.5"/>
+  <rect x="500" y="195" width="140" height="6" rx="3" fill="#3f3f46"/>
+  <rect x="500" y="213" width="180" height="6" rx="3" fill="#3f3f46" fill-opacity="0.5"/>
+  <rect x="500" y="245" width="100" height="6" rx="3" fill="#3f3f46"/>
+  <rect x="500" y="263" width="180" height="6" rx="3" fill="#3f3f46" fill-opacity="0.5"/>
+  <!-- Divider -->
+  <line x1="500" y1="295" x2="700" y2="295" stroke="#3f3f46" stroke-width="1"/>
+  <!-- Total -->
+  <rect x="600" y="315" width="80" height="10" rx="5" fill="#6366f1" fill-opacity="0.6"/>
+  <rect x="500" y="317" width="50" height="6" rx="3" fill="#a1a1aa" fill-opacity="0.4"/>
+  <!-- Dollar sign abstraction -->
+  <circle cx="200" cy="180" r="70" fill="none" stroke="#6366f1" stroke-width="2" stroke-opacity="0.2"/>
+  <circle cx="200" cy="180" r="50" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-opacity="0.15"/>
+  <text x="200" y="198" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="300" fill="#6366f1" fill-opacity="0.4" text-anchor="middle">$</text>
+  <!-- Speed lines -->
+  <line x1="100" y1="280" x2="180" y2="280" stroke="#6366f1" stroke-opacity="0.2" stroke-width="2" stroke-linecap="round"/>
+  <line x1="120" y1="300" x2="220" y2="300" stroke="#818cf8" stroke-opacity="0.15" stroke-width="2" stroke-linecap="round"/>
+  <line x1="90" y1="320" x2="160" y2="320" stroke="#6366f1" stroke-opacity="0.1" stroke-width="2" stroke-linecap="round"/>
+  <!-- Lightning bolt for "quick" -->
+  <path d="M310 120 L290 185 L310 185 L295 240" fill="none" stroke="#818cf8" stroke-width="2.5" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Floating dots -->
+  <circle cx="380" cy="100" r="2" fill="#6366f1" fill-opacity="0.4"/>
+  <circle cx="420" cy="350" r="3" fill="#818cf8" fill-opacity="0.3"/>
+  <circle cx="150" cy="120" r="2.5" fill="#a5b4fc" fill-opacity="0.3"/>
+  <circle cx="350" cy="280" r="2" fill="#6366f1" fill-opacity="0.25"/>
+  <!-- Project name -->
+  <text x="400" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="500" fill="#a1a1aa" text-anchor="middle" letter-spacing="6">QUICKINVOICE</text>
+</svg>
